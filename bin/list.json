@@ -44,14 +44,24 @@
       "keccak256": "0x6c38644ba44965d8afc47feab978fffbc1c062897060c9a714e741ae3d8fb79a",
       "sha256": "0x2ffebb70056bb40f84d3285ae11c37bd53310e66a3f1ac23edc2d37c0e79a082",
       "urls": []
+    },
+    {
+      "path": "hypjson-v0.4.0+commit.52ac0409.js",
+      "version": "0.4.0",
+      "build": "commit.52ac0409",
+      "longVersion": "0.4.0+commit.52ac0409",
+      "keccak256": "0xf1e55941f872ac593cf67328788610bc9e5a202512d6fc4dda81c013ec3d8bfb",
+      "sha256": "0x39b37ffac3463031db440039564c58cd74ebb9b994662daab260a8849183d032",
+      "urls": []
     }
   ],
   "releases": {
+    "0.4.0": "hypjson-v0.4.0+commit.52ac0409.js",
     "0.3.1": "hypjson-v0.3.1+commit.f8af5b22.js",
     "0.2.0": "hypjson-v0.2.0+commit.e36a0aea.js",
     "0.1.0": "hypjson-v0.1.0+commit.4b493011.js",
     "0.0.2": "hypjson-v0.0.2+commit.3e18e55d.js",
     "0.0.1": "hypjson-v0.0.1+commit.360d2d05.js"
   },
-  "latestRelease": "0.3.1"
+  "latestRelease": "0.4.0"
 }
